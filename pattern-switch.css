@@ -1,0 +1,6 @@
+/* 確認用のデザイン案切り替え（本番では使わない） */
+.pattern-switch{position:fixed;right:16px;bottom:16px;z-index:300;display:flex;gap:4px;padding:4px;background:#fff;border:1px solid rgba(0,25,42,.15);border-radius:999px;box-shadow:0 6px 20px rgba(0,25,42,.15);font:700 12px/1 'Zen Kaku Gothic New',sans-serif}
+.pattern-switch a{padding:8px 14px;border-radius:999px;color:#00192A;text-decoration:none}
+.pattern-switch a:hover{background:#F2F5F7}
+.pattern-switch a[aria-current]{background:#00192A;color:#fff}
+@media print{.pattern-switch{display:none}}

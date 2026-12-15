@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOPページ デザイン案の比較（A・B・C）｜フロイデ株式会社 コーポレートサイト</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--ink:#1A2B3F;--brand:#00192A;--gold:#FFAE01;--gold-text:#F2A300;--teal:#1E4D57;--paper:#F2F5F7;--muted:#5B6B7C;--line:rgba(26,43,63,.13)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN',sans-serif;line-height:1.9;letter-spacing:.05em;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.5;letter-spacing:-.025em}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding:0 32px}
+header{background:var(--brand);color:#fff;padding:64px 0 48px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.19em;color:var(--gold);margin-bottom:16px}
+.eyebrow:before{content:'';width:25px;height:2px;background:var(--gold)}
+header h1{font-size:32px;margin-bottom:16px}
+header p{font-size:14px;color:rgba(255,255,255,.8);max-width:760px}
+section{padding:64px 0}
+section+section{padding-top:0}
+h2{font-size:24px;margin-bottom:24px}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.point{background:var(--paper);padding:24px;border-top:3px solid var(--gold)}
+.point h3{font-size:16px;margin-bottom:8px}
+.point p{font-size:14px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);background:#fff}
+.thumb{display:block;aspect-ratio:16/15;overflow:hidden;border-bottom:1px solid var(--line);background:var(--paper)}
+.thumb img{width:100%;display:block}
+.card-body{padding:24px;display:flex;flex-direction:column;gap:16px;flex:1}
+.label{font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.17em;color:var(--gold-text)}
+.card h3{font-size:24px}
+.lead{font-size:14px}
+.fit{font-size:12px;color:var(--muted);background:var(--paper);padding:8px 12px}
+.card ul{margin:0;padding-left:1.2em;font-size:14px;color:var(--muted)}
+.btn{margin-top:auto;display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-height:49px;padding:12px 24px;background:var(--gold);color:var(--brand);font-size:14px;font-weight:700;text-decoration:none;border-radius:4px}
+.btn:hover{background:#fff;box-shadow:inset 0 0 0 1px var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid var(--line);padding:12px 16px;text-align:left;vertical-align:top}
+thead th{background:var(--brand);color:#fff;font-weight:700}
+tbody th{background:var(--paper);white-space:nowrap}
+.note{font-size:12px;color:var(--muted);margin-top:16px}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:var(--muted)}
+@media(max-width:960px){.points,.cards{grid-template-columns:1fr}.table-wrap{overflow-x:auto}table{min-width:720px}}
+@media(max-width:767px){.wrap{padding:0 24px}header h1{font-size:24px}}
+</style>
+</head><body>
+<header><div class="wrap">
+ <div class="eyebrow">DESIGN PATTERNS ／ 2026.12.15</div>
+ <h1>TOPページ デザイン案の比較（A・B・C）</h1>
+ <p>12/15にいただいたご意見をもとに、TOPページを3つの方向で作り直しました。3案とも同じ内容・同じ構成で、色の使い方、角の処理、ずらす表現の量だけが違います。各案の右下にある切り替えボタンで、案どうしを行き来できます。</p>
+</div></header>
+
+<section><div class="wrap">
+ <h2>3案に共通して反映したこと</h2>
+ <div class="points">
+  <div class="point"><h3>ロゴとブランドの一貫性</h3><p>濃い面はロゴの紺（#00192A）を基本にし、金もロゴの金（#FFAE01）に揃えました。青緑は矢印の箱や小さなタグなど、アクセント程度にとどめています。</p></div>
+  <div class="point"><h3>基本を揃える</h3><p>事業紹介と課題のカードの段差をなくし、高さを揃えました。角の処理は1種類に統一しています（A・Bは同じ大きさの角のカット、Cは同じ大きさの角丸）。</p></div>
+  <div class="point"><h3>ボタンの読みやすさ</h3><p>金のボタンの文字をロゴの紺にし、文字と背景のコントラスト比を9.64:1にしました。キーボード操作時の枠（フォーカス）も見えやすい色に変えています。</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>3つの案</h2>
+ <div class="cards">
+  <article class="card">
+   <a class="thumb" href="00_top_a.html"><img src="images/patterns/top_a.jpg" alt="A案のTOPページのファーストビュー" loading="lazy"></a>
+   <div class="card-body">
+    <span class="label">PATTERN A</span>
+    <h3>端正</h3>
+    <p class="lead">信頼感を最優先した案です。影を使わず、細い線で区切ります。いただいたカンプにいちばん近い見た目です。</p>
+    <p class="fit">重視：システム開発会社としての信頼感</p>
+    <ul>
+     <li>紺＋金が中心</li>
+     <li>影なし、線で区切る</li>
+     <li>ずらす表現はヒーローとお問い合わせの2か所だけ</li>
+    </ul>
+    <a class="btn" href="00_top_a.html">A案を見る<span aria-hidden="true">→</span></a>
+   </div>
+  </article>
+  <article class="card">
+   <a class="thumb" href="00_top_b.html"><img src="images/patterns/top_b.jpg" alt="B案のTOPページのファーストビュー" loading="lazy"></a>
+   <div class="card-body">
+    <span class="label">PATTERN B</span>
+    <h3>見せ場集中</h3>
+    <p class="lead">基本は揃えたうえで、御社の強みを伝える2か所だけを見せ場にした案です。</p>
+    <p class="fit">重視：強み（AI技術とベテランエンジニア）の印象づけ</p>
+    <ul>
+     <li>見せ場1：AI×エンジニア（カードの段差、境目にまたがるパネル）</li>
+     <li>見せ場2：私たちの向き合い方の写真（背面に金の面）</li>
+     <li>影は薄く統一</li>
+    </ul>
+    <a class="btn" href="00_top_b.html">B案を見る<span aria-hidden="true">→</span></a>
+   </div>
+  </article>
+  <article class="card">
+   <a class="thumb" href="00_top_c.html"><img src="images/patterns/top_c.jpg" alt="C案のTOPページのファーストビュー" loading="lazy"></a>
+   <div class="card-body">
+    <span class="label">PATTERN C</span>
+    <h3>親しみ</h3>
+    <p class="lead">親身でとっつきやすい印象を優先した案です。白を基調に明るくまとめ、角を小さく丸めています。</p>
+    <p class="fit">重視：「親身になってくれる」印象、とっつきやすさ</p>
+    <ul>
+     <li>紺の面はAI×エンジニアとお問い合わせだけ</li>
+     <li>角は小さな角丸で統一</li>
+     <li>人物写真を大きく、金の薄い面で温かみを出す</li>
+    </ul>
+    <a class="btn" href="00_top_c.html">C案を見る<span aria-hidden="true">→</span></a>
+   </div>
+  </article>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>違いの一覧</h2>
+ <div class="table-wrap"><table>
+  <thead><tr><th>項目</th><th>A：端正</th><th>B：見せ場集中</th><th>C：親しみ</th></tr></thead>
+  <tbody>
+   <tr><th>紺の面</th><td>締めの一文、AI×エンジニア、採用、お問い合わせ</td><td>締めの一文、AI×エンジニア、採用、お問い合わせ</td><td>AI×エンジニア、お問い合わせのみ（締めの一文と採用は薄い金の面）</td></tr>
+   <tr><th>角の処理</th><td>角のカット（1サイズ）</td><td>角のカット（1サイズ）</td><td>角丸（1サイズ）</td></tr>
+   <tr><th>影</th><td>なし（線で区切る）</td><td>薄い影で統一</td><td>やわらかい影で統一</td></tr>
+   <tr><th>ずらす表現</th><td>ヒーロー下の帯、お問い合わせの角</td><td>AI×エンジニア、向き合い方の写真</td><td>向き合い方の写真の背面（薄い金の面）</td></tr>
+   <tr><th>ヒーロー下の帯</th><td>写真に重ねる</td><td>写真の下に並べる</td><td>写真に重ねる（角丸のカード）</td></tr>
+   <tr><th>一気通貫型カード</th><td>薄い金の面＋金の枠線</td><td>薄い金の面＋金の枠線</td><td>薄い金の面（枠線なし）</td></tr>
+  </tbody>
+ </table></div>
+ <p class="note">※確認用のページです。各案の右下の切り替えボタンは確認用で、本番には入りません。下層ページは、案の決定後に同じルールで調整します。</p>
+</div></section>
+<footer><div class="wrap">© 2026 Freude Inc.　制作：株式会社あいふろいで</div></footer>
+</body></html>
