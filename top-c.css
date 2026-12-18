@@ -121,14 +121,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 ========================================================== */
 :root{
  --shadow:0 8px 24px rgba(0,25,42,.08);      /* 1-1 影は1枚 */
- --fs-56:56px;                               /* 1-3 タブレットのヒーロー見出し専用 */
  --urgent:#C62828;                           /* 2-2 */
  --gold-tint:#FFF4DB;                        /* 2-7 薄い金の面 */
  --gold-tint-strong:#FFEDC7;                 /* 2-7 写真の背面 */
  --gold-marker:#FFD273;                      /* 2-7 強調の下線 */
 }
 
-/* 1-3 見出しは画面幅ごとの固定値（PC 72/40・タブレット 56/32・スマホ 32/24） */
+/* 1-3 見出しは画面幅ごとの固定値（PC 72/40・タブレット 40/32・スマホ 32/24） */
 h2{font-size:var(--fs-40)}
 .hero h1{font-size:72px}
 
@@ -141,6 +140,7 @@ h2{font-size:var(--fs-40)}
 .eyebrow{color:var(--brand)}
 .recruit-panel .eyebrow{color:var(--brand)}
 .case-category{color:var(--muted)}
+.service-id{color:var(--brand)}                /* 事業カードの英字ラベルも紺（番号は文字色のまま） */
 
 /* 2-2 緊急の赤 */
 .news-row.urgent{border-left-color:var(--urgent)}
@@ -178,7 +178,7 @@ h2{font-size:var(--fs-40)}
 /* タブレット（541〜840px） */
 @media(min-width:541px) and (max-width:840px){
  :root{--sp-section:96px}                     /* 2-10 */
- .hero h1{font-size:var(--fs-56)}            /* 1-3 */
+ .hero h1{font-size:40px}                     /* 1-3（56pxだと541〜596pxで折り返すため40px） */
  h2{font-size:var(--fs-32)}
 }
 
