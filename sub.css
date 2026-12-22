@@ -236,6 +236,30 @@ main blockquote cite{display:block;margin-top:var(--sp-12);font-size:var(--fs-12
 .submit-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-16) var(--sp-24)}
 .submit-row .muted{font-size:var(--fs-12)}
 
+/* ---------- 開発事例 一覧 ---------- */
+.case-image.photo-slot{border-radius:0}
+.page-case-list .case-image.photo-slot{aspect-ratio:4/3}
+.case-card{display:flex;flex-direction:column}
+.case-copy{display:flex;flex:1;flex-direction:column}
+.case-card .card-link{margin-top:auto}
+
+/* ---------- 方針ページ ---------- */
+.page-policy .article-body{margin-top:0}
+.policy-list{display:grid;gap:var(--sp-8);margin:var(--sp-16) 0 0;padding:0;list-style:none;font-size:var(--fs-16);line-height:1.9}
+.policy-list li{position:relative;padding-left:var(--sp-24)}
+.policy-list li:before{content:'';position:absolute;left:var(--sp-4);top:.8em;width:8px;height:2px;background:var(--gold)}
+.policy-date{margin-top:var(--sp-48);text-align:right;font-size:var(--fs-14);line-height:1.9;color:var(--muted)}
+
+/* ---------- 404 ---------- */
+.not-found{padding:var(--sp-96) 0 var(--sp-section);text-align:center}
+.not-found-no{margin-bottom:var(--sp-16);font-family:'Space Grotesk',sans-serif;font-size:72px;font-weight:700;line-height:1.5;color:var(--gold)}
+.not-found h1{font-size:var(--fs-32)}
+.not-found .lead{margin:var(--sp-24) auto var(--sp-32)}
+.not-found-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-16);margin:var(--sp-64) 0 0;padding:0;list-style:none;text-align:left}
+.not-found-links a{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-24);padding:var(--sp-16) var(--sp-24);border:1px solid var(--line);border-radius:var(--radius);background:#fff;font-size:var(--fs-14);font-weight:700}
+.not-found-links a:hover{border-color:var(--brand)}
+.not-found-links .arrow-box{width:28px;height:28px;font-size:var(--fs-16)}
+
 /* ---------- タブレット 541〜840px ---------- */
 @media(max-width:840px){
  main .contact h2{font-size:var(--fs-32)}
@@ -249,6 +273,8 @@ main blockquote cite{display:block;margin-top:var(--sp-12);font-size:var(--fs-12
  .with-aside{grid-template-columns:1fr}
  .step-row{gap:var(--sp-24);grid-template-columns:112px minmax(0,1fr)}
  .office .grid-2{grid-template-columns:1fr}
+ .page-case-list .case-card{display:grid}
+ .page-case-list .case-image.photo-slot{aspect-ratio:auto}
  .mvv-row{grid-template-columns:1fr}
 }
 
@@ -292,4 +318,12 @@ main blockquote cite{display:block;margin-top:var(--sp-12);font-size:var(--fs-12
  .voice-photo{width:96px}
  .prev-next{grid-template-columns:1fr}
  main blockquote{padding:var(--sp-24)}
+ .page-case-list .case-card{display:flex}
+ .page-case-list .case-image.photo-slot{aspect-ratio:4/3;min-height:0}
+ .policy-list{font-size:var(--fs-14)}
+ .not-found{padding:var(--sp-64) 0}
+ .not-found-no{font-size:var(--fs-40)}
+ .not-found h1{font-size:var(--fs-24)}
+ .not-found .lead{text-align:left}
+ .not-found-links{grid-template-columns:1fr;margin-top:var(--sp-48)}
 }
