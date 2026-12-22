@@ -206,3 +206,5 @@ h2{font-size:var(--fs-40)}
 .service-card .card-link{margin-top:auto}
 /* 2026-12-22 見出しを意味のまとまりで折り返す */
 .issue-card h3 .phrase{margin-right:0}
+/* 2026-12-22 開発事例の見出しに「一覧を見る」を置く（スマホは見出しの下） */
+.cases .section-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:var(--sp-24)}
