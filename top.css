@@ -197,3 +197,10 @@ h2{font-size:var(--fs-40)}
 
 /* 2026-12-22 AI×エンジニアのカード3枚の高さをそろえる */
 .dqc-grid{align-items:stretch}
+/* 2026-12-22 課題カードの高さをそろえる */
+.issue-grid{align-items:stretch}
+/* 2026-12-22 事業カードの高さと「詳しく見る」の位置をそろえる */
+.service-grid{align-items:stretch}
+.service-card,.service-card-inner{display:flex;flex-direction:column}
+.service-card-inner{flex:1}
+.service-card .card-link{margin-top:auto}
