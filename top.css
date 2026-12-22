@@ -204,3 +204,5 @@ h2{font-size:var(--fs-40)}
 .service-card,.service-card-inner{display:flex;flex-direction:column}
 .service-card-inner{flex:1}
 .service-card .card-link{margin-top:auto}
+/* 2026-12-22 見出しを意味のまとまりで折り返す */
+.issue-card h3 .phrase{margin-right:0}
