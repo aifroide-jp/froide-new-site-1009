@@ -194,3 +194,6 @@ h2{font-size:var(--fs-40)}
  .burger{width:36px;height:36px}
  .service-card-inner,.issue-card,.dqc-card,.dqc-card:nth-child(2),.dqc-card:nth-child(3),.engagement-card,.case-copy,.game-copy{padding:var(--sp-24)}  /* 2-9 */
 }
+
+/* 2026-12-22 AI×エンジニアのカード3枚の高さをそろえる */
+.dqc-grid{align-items:stretch}
